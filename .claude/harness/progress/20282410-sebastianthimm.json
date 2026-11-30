@@ -9,6 +9,15 @@
       "commits": [
         "6f14002535ac4f55dd676f49c8cf10958b190c7e"
       ]
+    },
+    {
+      "task": "T8",
+      "at": "2026-11-30T10:38:05.205Z",
+      "route": "written",
+      "branch": "T8-footer",
+      "commits": [
+        "cb96513e6f287e8b139dc085c13866e8d59bacc1"
+      ]
     }
   ]
 }
