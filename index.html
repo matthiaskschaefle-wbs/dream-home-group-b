@@ -6,7 +6,7 @@
 
     <!-- Rename this. It is the first thing FR008 touches, and it is what shows
          up in the browser tab and in the Google result. -->
-    <title>Find Your Dream Home</title>
+    <title>Dwello | Find Your Dream Home</title>
 
      <!-- Shared font: Google Montserrat
       Headings: 600 SemiBold, 700 Bold
@@ -63,8 +63,8 @@
          is an element that means "this is the site's navigation"; find it rather
          than saying so in a class name. On a phone this has to survive without
          JavaScript. -->
-     <header class="bg-cream text-brand">
-          <div class="px-6 md:px-10 lg:px-26 py-4 md:py-6 lg:py-10 flex items-center justify-between">
+     <header class="bg-cream text-brand px-6 md:px-10 lg:px-26 py-4 md:py-6 lg:py-10">
+          <div class="max-w-7xl mx-auto flex items-center justify-between">
                <a href="#home">
                     <img
                          src="assets/logo.svg"
@@ -138,7 +138,7 @@
                so the bar sits across the edge between cream and white. -->
           <div aria-hidden="true" class="absolute inset-x-0 top-0 bottom-28 md:bottom-20 -z-10 bg-cream"></div>
 
-          <div class="grid items-center gap-8 lg:grid-cols-2 lg:items-end lg:gap-12">
+          <div class="max-w-7xl mx-auto grid items-center gap-8 lg:grid-cols-2 lg:items-end lg:gap-12">
                <!-- lg:pb-32 = the search bar's upward overlap (lg:-mt-24, 96px)
                     plus 32px of space between the button and the bar. -->
                <div class="flex flex-col items-start gap-6 lg:gap-8 lg:self-center lg:pb-32">
@@ -161,7 +161,7 @@
                >
           </div>
 
-          <form role="search" action="#properties" method="get" class="relative mt-8 grid gap-4 rounded-2xl bg-sand p-6 shadow-xl shadow-brand/10 md:grid-cols-2 lg:-mt-24 lg:grid-cols-[1fr_1fr_1fr_auto] lg:gap-6 lg:px-8 lg:py-12">
+          <form role="search" action="#properties" method="get" class="relative max-w-7xl mx-auto mt-8 grid gap-4 rounded-2xl bg-sand p-6 shadow-xl shadow-brand/10 md:grid-cols-2 lg:-mt-24 lg:grid-cols-[1fr_1fr_1fr_auto] lg:gap-6 lg:px-8 lg:py-12">
                <div class="relative">
                     <label for="search-location" class="sr-only">Location</label>
                     <input
@@ -231,14 +231,14 @@
 <section
     id="about"
     aria-labelledby="about-title"
-    class="py-15 px-6 md:px-10 lg:px-26"
+    class="py-16 px-6 md:px-10 lg:px-26"
 >
-<div class="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-[25px] md:gap-15">        <!-- Left: Property Image -->
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-6 md:gap-15">        <!-- Left: Property Image -->
         <div class="flex-1">
             <img
                 src="assets/luxury_home.png"
                 alt="Modern luxury dream home"
-                class="block w-full h-[230px] md:h-[280px] object-cover rounded-xl"
+                class="block w-full h-57.5 md:h-70 object-cover rounded-xl"
 
             >
         </div>
@@ -246,12 +246,11 @@
         <!-- Right: About Content -->
         <div class="flex-1">
 
-<h2 id="about-title" class="text-[24px] md:text-[28px] font-extrabold text-brand leading-[1.3] mb-[18px]">
-    We Help You To Find<br>
-    Your Dream Home
+<h2 id="about-title" class="text-3xl md:text-4xl font-extrabold text-brand leading-[1.3] mb-4.5 max-w-lg text-balance">
+    We Help You To Find Your Dream Home
 </h2>
 
-<p class="text-[14px] text-cocoa leading-[1.6] mb-[28px]">
+<p class="text-base md:text-lg text-cocoa leading-relaxed mb-7">
     From cozy cottages to luxurious estates, our
     dedicated team guides you through every step
     of the journey, ensuring your dream home
@@ -262,27 +261,27 @@
 <dl class="flex flex-row justify-between gap-3 md:gap-5">
 
     <div class="flex flex-col-reverse">
-<dt class="text-cocoa text-[11px] md:text-[13px]">            Houses Available
+<dt class="text-cocoa text-sm md:text-base">            Houses Available
         </dt>
-<dd class="text-cocoa font-extrabold text-[23px] md:text-[28px] mb-1">
+<dd class="text-cocoa font-extrabold text-2xl md:text-3xl mb-1">
                  8K+
         </dd>
     </div>
 
     <div class="flex flex-col-reverse">
-<dt class="text-cocoa text-[11px] md:text-[13px]">
+<dt class="text-cocoa text-sm md:text-base">
                  Houses Sold
         </dt>
-<dd class="text-cocoa font-extrabold text-[23px] md:text-[28px] mb-1">
+<dd class="text-cocoa font-extrabold text-2xl md:text-3xl mb-1">
                  6K+
         </dd>
     </div>
 
     <div class="flex flex-col-reverse">
-<dt class="text-cocoa text-[11px] md:text-[13px]">
+<dt class="text-cocoa text-sm md:text-base">
                  Trusted Agents
         </dt>
-<dd class="text-cocoa font-extrabold text-[23px] md:text-[28px] mb-1">            2K+
+<dd class="text-cocoa font-extrabold text-2xl md:text-3xl mb-1">            2K+
         </dd>
     </div>
 
@@ -299,11 +298,11 @@
 <section
   id="features"
   aria-labelledby="features-title"
-  class="py-15 px-6 md:px-10 lg:px-26"
+  class="py-16 px-6 md:px-10 lg:px-26"
 >
   <h2
     id="features-title"
-    class="text-center text-[24px] md:text-[36px] font-extrabold text-brand"
+    class="text-center text-3xl md:text-4xl font-extrabold text-brand"
   >
     Why Choose Us
   </h2>
@@ -312,7 +311,7 @@
 Elevating Your Home Buying Experience with Expertise, Integrity, and Unmatched Personalized Service
   </p>
 
-<ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mt-12">
+<ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto mt-12">
 
   <!-- Card 1 -->
   <li class="bg-sand rounded-2xl p-6 shadow-sm">
@@ -364,7 +363,7 @@ Providing peace of mind with our responsive and attentive customer service
          Our Popular Residences
      </h2>
 
-     <ul class="mt-12 max-w-6xl mx-auto grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+     <ul class="mt-12 max-w-7xl mx-auto grid gap-8 md:grid-cols-2 lg:grid-cols-3">
          <li>
              <article class="h-full rounded-[18px] overflow-hidden bg-sand shadow-[0_4px_30px_rgba(43,27,18,0.12)]">
                  <img src="assets/house-san-francisco.png" alt="Modern white two-storey villa with pool and large glass windows" class="w-full aspect-382/356 object-cover">
@@ -384,7 +383,7 @@ Providing peace of mind with our responsive and attentive customer service
                          </li>
                      </ul>
                      <div class="flex items-center justify-between">
-                         <a href="#contact" class="rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-cocoa">Sign up</a>
+                         <a href="#contact" class="rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-cocoa focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">Sign up<span class="sr-only"> for San Francisco, California</span></a>
                          <p class="text-xl font-bold text-cocoa"><data value="2500000">$2,500,000</data></p>
                      </div>
                  </div>
@@ -409,7 +408,7 @@ Providing peace of mind with our responsive and attentive customer service
                          </li>
                      </ul>
                      <div class="flex items-center justify-between">
-                         <a href="#contact" class="rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-cocoa">Sign up</a>
+                         <a href="#contact" class="rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-cocoa focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">Sign up<span class="sr-only"> for Beverly Hills, California</span></a>
                          <p class="text-xl font-bold text-cocoa"><data value="850000">$850,000</data></p>
                      </div>
                  </div>
@@ -434,7 +433,7 @@ Providing peace of mind with our responsive and attentive customer service
                          </li>
                      </ul>
                      <div class="flex items-center justify-between">
-                         <a href="#contact" class="rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-cocoa">Sign up</a>
+                         <a href="#contact" class="rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-cocoa focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">Sign up<span class="sr-only"> for Palo Alto, California</span></a>
                          <p class="text-xl font-bold text-cocoa"><data value="3700000">$3,700,000</data></p>
                      </div>
                  </div>
@@ -448,7 +447,7 @@ Providing peace of mind with our responsive and attentive customer service
                What People Say About Dwello
           </h2>
           <ul aria-label="Customer testimonials"
-               class="mt-12 max-w-6xl mx-auto grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+               class="mt-12 max-w-7xl mx-auto grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                <li class="rounded-[18px] overflow-hidden bg-sand">
                     <img src="assets/room-sarah.jpg" alt="Bright bedroom with a large upholstered bed"
                          width="382" height="169" loading="lazy"
@@ -575,7 +574,7 @@ Providing peace of mind with our responsive and attentive customer service
          Footers are where heading levels and list markup quietly go wrong,
          because it looks like decoration and is not. -->
      <footer class="bg-sand px-6 md:px-10 lg:px-26 py-12 md:py-16 lg:py-20 text-cocoa">
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4 md:gap-6 lg:gap-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4 md:gap-6 lg:gap-8">
                <div class="md:col-span-2 flex flex-col gap-8 max-w-56 items-start">
                     <a href="#home">
                          <img
